@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(psql --version)",
+      "Read(//c/Program Files/PostgreSQL//**)",
+      "Read(//c//**)",
+      "Bash(export PATH=\"/c/Program Files/PostgreSQL/18/bin:$PATH\")",
+      "Bash(PGPASSWORD=sql psql -U postgres -h localhost -c \"SELECT 1 AS ok;\")",
+      "Bash(npm run *)",
+      "Bash(npm install *)"
+    ]
+  }
+}
